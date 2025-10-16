@@ -15,6 +15,12 @@
     .fallback {
       display: none;
     }
+    .app-icon {
+      width: 120px; /* adjust size as needed */
+      margin-bottom: 1rem;
+      border-radius: 20px; /* to give it rounded corners */
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
     .btn {
       display: inline-block;
       margin: 0.5rem;
@@ -24,6 +30,7 @@
       background-color:  #007bff;
       color: white;
       border-radius: 5px;
+      transition: background-color 0.3s ease;
     }
     .btn:hover {
       background-color: #0056b3;
@@ -53,10 +60,11 @@
 </head>
 <body>
   <div class="fallback">
+    <img class="app-icon" src="https://play-lh.googleusercontent.com/CLX-FtwD7P8IU-L7soLrWPegmb6KTV-M6qLGt9KKfnbFnHun2xa2S4cYfTy1b6NnCA=w240-h480-rw" alt="Genpact Hub App Icon">
     <h1>Get the App</h1>
     <p>If you are not redirected automatically, use the buttons below:</p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.servicenow.public.genpacthub.fulfiller" target="_blank">Google Play Store</a>
-    <a class="btn" href="https://apps.apple.com/in/app/genpact-hub/id6446353751" target="_blank">Apple App Store</a>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.servicenow.public.genpacthub.fulfiller" target="_blank" rel="noopener noreferrer">Google Play Store</a>
+    <a class="btn" href="https://apps.apple.com/in/app/genpact-hub/id6446353751" target="_blank" rel="noopener noreferrer">Apple App Store</a>
   </div>
 </body>
 </html>
